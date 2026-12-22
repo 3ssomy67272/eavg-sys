@@ -9,7 +9,7 @@ export default function FleetsPage() {
       id: '1',
       name: 'Boeing 777-300ER',
       image: 'https://i.postimg.cc/x1vbkNbs/Screenshot-3.png',
-      count: 5,
+      count: 4,
       range: '7,370 NM',
       speed: 'Mach 0.84',
       capacity: '346 passengers',
@@ -23,9 +23,9 @@ export default function FleetsPage() {
       count: 8,
       range: '7,635 NM',
       speed: 'Mach 0.85',
-      capacity: '309 passengers',
+      capacity: '364 passengers',
       description: null,
-      voteUrl: 'https://community.infiniteflight.com/t/egyptair-boeing-787-9-dreamliner/349791'
+      voteUrl: null
     },
     {
       id: '3',
@@ -64,7 +64,7 @@ export default function FleetsPage() {
       id: '6',
       name: 'Boeing 737-800',
       image: 'https://i.postimg.cc/yddfDXMG/Egytpair-B738.jpg',
-      count: 30,
+      count: 31,
       range: '2,935 NM',
       speed: 'Mach 0.78',
       capacity: '144/154 passengers',
@@ -96,7 +96,7 @@ export default function FleetsPage() {
       id: '9',
       name: 'Airbus A330-200',
       image: 'https://i.postimg.cc/zfWctf5z/8390bb2f3a41752eb92d6fe62707c1caa4ce48bc-2-1600x1200.jpg',   //https://postimg.cc/delete/TBj4ZDjn/f6133db3
-      count: 5,
+      count: 7,
       range: '7,250 NM',
       speed: 'Mach 0.82',
       capacity: '268 passengers',
@@ -107,7 +107,7 @@ export default function FleetsPage() {
       id: '10',
       name: 'Boeing 737 Max 8',
       image: 'https://i.postimg.cc/MpXTjCw3/su-ggm-egyptair-boeing-737-8-max-Planespotters-Net-1915265-c74c0c2a0a-o.jpg',
-      count: 3,
+      count: 5,
       range: '3,510 NM',
       speed: 'Mach 0.79',
       capacity: '189 passengers',
