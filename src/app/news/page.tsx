@@ -21,8 +21,8 @@ export default function NewsPage() {
       { month: 'August', name: 'EyadRadwan209', hours: 54, image: "https://sea1.discourse-cdn.com/infiniteflight/user_avatar/community.infiniteflight.com/eyadradwan209/144/1467299_2.png" },
       { month: 'September', name: 'Ibrahim_Dasuki', hours: 40, image: "https://sea1.discourse-cdn.com/infiniteflight/user_avatar/community.infiniteflight.com/ibrahim_dasuki/288/911497_2.png" },
       { month: 'October', name: 'Pranitabh_Roy', hours: 117, image: 'https://sea1.discourse-cdn.com/infiniteflight/user_avatar/community.infiniteflight.com/pranitabh_roy/288/1227206_2.png' },
-      { month: 'November', name: 'TBA', hours: 0, image: null },
-      { month: 'December', name: 'TBA', hours: 0, image: null },
+      { month: 'November', name: 'Pranitabh_Roy', hours: 60, image: 'https://sea1.discourse-cdn.com/infiniteflight/user_avatar/community.infiniteflight.com/pranitabh_roy/288/1227206_2.png' },
+      { month: 'December', name: 'Pranitabh_Roy', hours: 66, image: 'https://sea1.discourse-cdn.com/infiniteflight/user_avatar/community.infiniteflight.com/pranitabh_roy/288/1227206_2.png' },
     ],
     '2025': [
       { month: 'January', name: 'IFSpencer', hours: 23, image: "https://sea1.discourse-cdn.com/infiniteflight/user_avatar/community.infiniteflight.com/ifspencer/144/1408212_2.png" },
@@ -36,7 +36,7 @@ export default function NewsPage() {
       { month: 'September', name: '_saleh', hours: 260, image: "https://avatars.discourse-cdn.com/v4/letter/_/da6949/144.png" },
       { month: 'October', name: '_saleh', hours: 245, image: "https://avatars.discourse-cdn.com/v4/letter/_/da6949/144.png" },
       { month: 'November', name: 'Adam_Ashraf', hours: 88, image: "https://sea1.discourse-cdn.com/infiniteflight/user_avatar/community.infiniteflight.com/adam_ashraf/144/1588954_2.png" },
-      { month: 'January', name: 'Krzysztof_Paszek', hours: 27, image: "https://sea1.discourse-cdn.com/infiniteflight/user_avatar/community.infiniteflight.com/krzysztof_paszek/144/1596663_2.png" },
+      { month: 'December', name: 'Krzysztof_Paszek', hours: 27, image: "https://sea1.discourse-cdn.com/infiniteflight/user_avatar/community.infiniteflight.com/krzysztof_paszek/144/1596663_2.png" },
     ]
   };
 
